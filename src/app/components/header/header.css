@@ -1,0 +1,28 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    background: #0b0d17;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 1.8rem;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+.nav a {
+    margin-left: 2rem;
+    color: #d1d5db;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.nav a:hover {
+    color: white;
+}

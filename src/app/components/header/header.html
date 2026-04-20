@@ -1,1 +1,9 @@
-<p>header works!</p>
+<header class="header">
+    <div class="logo">PIXAR</div>
+
+    <nav class="nav">
+        <a *ngFor="let s of sections" [href]="'#' + s.fragment">
+            {{ s.label }}
+        </a>
+    </nav>
+</header>

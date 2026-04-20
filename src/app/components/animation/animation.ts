@@ -2,8 +2,13 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-animation',
-  imports: [],
+  standalone: true,
   templateUrl: './animation.html',
   styleUrl: './animation.css',
 })
-export class Animation {}
+export class Animation {
+  title = 'INSIDE OUT 2';
+  subtitle = 'DISNEY · PIXAR';
+  cta = 'NOW STREAMING';
+  platform = 'DISNEY+';
+}

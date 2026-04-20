@@ -1,9 +1,13 @@
-import { Component } from '@angular/core';
+import { NgSwitch, NgSwitchCase } from '@angular/common';
+import { Component, Input } from '@angular/core';
 
 @Component({
   selector: 'app-content',
-  imports: [],
+  standalone: true,
+  imports: [NgSwitch, NgSwitchCase],
   templateUrl: './content.html',
   styleUrl: './content.css',
 })
-export class Content {}
+export class Content {
+  @Input() section: 'films' | 'technology' | 'careers' | 'more' = 'films';
+}
